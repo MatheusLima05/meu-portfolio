@@ -1,0 +1,35 @@
+
+:root {
+  /* Cores principais */
+  --color-background: #0b1120;
+  --color-surface: #111a2e;
+  --color-surface-light: #19243a;
+
+  /* Destaques */
+  --color-primary: #3b82f6;
+  --color-secondary: #8b5cf6;
+  --color-primary-hover: #2563eb;
+
+  /* Textos */
+  --color-text: #f1f5f9;
+  --color-text-muted: #94a3b8;
+
+  /* Bordas e efeitos */
+  --color-border: #263449;
+  --color-glow: rgba(59, 130, 246, 0.15);
+
+  /* Tipografia */
+  --font-primary: 'Inter', Arial, sans-serif;
+
+  /* Layout */
+  --container-width: 1120px;
+  --header-height: 76px;
+
+  /* Bordas */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+
+  /* Transições */
+  --transition: 0.3s ease;
+}
