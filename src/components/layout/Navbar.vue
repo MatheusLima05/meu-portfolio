@@ -22,7 +22,7 @@ function closeMenu() {
   <header class="navbar">
     <div class="container navbar-content">
       <a href="#inicio" class="logo" @click="closeMenu">
-        Francisco Santos<span>.</span>
+        Matheus Lima<span>.</span>
       </a>
 
       <button
